@@ -1,0 +1,15 @@
+{
+  "checkpoint": "checkpoints/rl_tsp20_from_sft/best.pt",
+  "problem": "tsp20",
+  "split": "test",
+  "n_instances": 100,
+  "avg_greedy_length": 4.022104620933533,
+  "avg_active_search_length": 3.86625848531723,
+  "avg_improvement": 0.15584613561630256,
+  "optimality_gap_greedy_pct": 4.171887402594843,
+  "optimality_gap_active_search_pct": 0.13549660185458445,
+  "n_steps": 15,
+  "samples_per_step": 8,
+  "lr": 0.0001,
+  "temperature": 1.0
+}

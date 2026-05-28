@@ -1,0 +1,32 @@
+{
+  "greedy": {
+    "avg_tour_length": 4.009246673583984,
+    "optimality_gap_pct": 3.8388685555577977
+  },
+  "decoding": {
+    "greedy": {
+      "decode": "greedy",
+      "avg_tour_length": 4.009246673583984,
+      "optimality_gap_pct": 3.8388685555577977,
+      "num_samples": null,
+      "beam_width": null
+    },
+    "sample": {
+      "decode": "sample",
+      "avg_tour_length": 3.864546203613281,
+      "optimality_gap_pct": 0.09114877063782771,
+      "num_samples": 128,
+      "beam_width": null
+    },
+    "beam": {
+      "decode": "beam",
+      "avg_tour_length": 3.914212951660156,
+      "optimality_gap_pct": 1.3775098608650722,
+      "num_samples": null,
+      "beam_width": 5
+    }
+  },
+  "init": "sft",
+  "algo": "reinforce",
+  "sft_checkpoint": "checkpoints/sft_tsp20/best.pt"
+}

@@ -1,0 +1,30 @@
+{
+  "teacher_forcing_greedy": {
+    "loss": 0.4846120774745941,
+    "avg_tour_length": 4.0351953125,
+    "optimality_gap_pct": 4.510934288841082
+  },
+  "decoding": {
+    "greedy": {
+      "decode": "greedy",
+      "avg_tour_length": 4.0351953125,
+      "optimality_gap_pct": 4.510934288841082,
+      "num_samples": null,
+      "beam_width": null
+    },
+    "sample": {
+      "decode": "sample",
+      "avg_tour_length": 3.8653118896484373,
+      "optimality_gap_pct": 0.11097992048532024,
+      "num_samples": 128,
+      "beam_width": null
+    },
+    "beam": {
+      "decode": "beam",
+      "avg_tour_length": 3.897934875488281,
+      "optimality_gap_pct": 0.9559102064747224,
+      "num_samples": null,
+      "beam_width": 5
+    }
+  }
+}

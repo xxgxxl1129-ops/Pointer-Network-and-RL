@@ -1,0 +1,242 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1.9845009453688995,
+    "val_loss": 1.8405307680368423,
+    "val_avg_tour_length": 7.497455261230469,
+    "val_optimality_gap_pct": 94.89920938800908,
+    "lr": 0.001
+  },
+  {
+    "epoch": 2,
+    "train_loss": 1.8112663951101182,
+    "val_loss": 1.802643820643425,
+    "val_avg_tour_length": 7.438364868164062,
+    "val_optimality_gap_pct": 93.36313208046951,
+    "lr": 0.001
+  },
+  {
+    "epoch": 3,
+    "train_loss": 1.6368162760251685,
+    "val_loss": 0.8771277889609337,
+    "val_avg_tour_length": 4.349393005371094,
+    "val_optimality_gap_pct": 13.064130232027695,
+    "lr": 0.001
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.6466628131987173,
+    "val_loss": 0.5997999608516693,
+    "val_avg_tour_length": 4.16768212890625,
+    "val_optimality_gap_pct": 8.340486685485489,
+    "lr": 0.001
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.5735447814192953,
+    "val_loss": 0.5765957534313202,
+    "val_avg_tour_length": 4.125300018310547,
+    "val_optimality_gap_pct": 7.238747554074913,
+    "lr": 0.001
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.5541892730737035,
+    "val_loss": 0.5618318021297455,
+    "val_avg_tour_length": 4.102791229248047,
+    "val_optimality_gap_pct": 6.653622996513667,
+    "lr": 0.001
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.5430736013605625,
+    "val_loss": 0.5534400716423988,
+    "val_avg_tour_length": 4.098870178222656,
+    "val_optimality_gap_pct": 6.55169377944044,
+    "lr": 0.001
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.5345527484447141,
+    "val_loss": 0.5481800511479378,
+    "val_avg_tour_length": 4.0931483764648435,
+    "val_optimality_gap_pct": 6.402953360189237,
+    "lr": 0.001
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.5266754887526548,
+    "val_loss": 0.5371537879109383,
+    "val_avg_tour_length": 4.099747680664063,
+    "val_optimality_gap_pct": 6.5745047901243705,
+    "lr": 0.001
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.5164357646356655,
+    "val_loss": 0.5334904491901398,
+    "val_avg_tour_length": 4.080862670898438,
+    "val_optimality_gap_pct": 6.083581757660548,
+    "lr": 0.001
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.5086671147919908,
+    "val_loss": 0.5251788571476936,
+    "val_avg_tour_length": 4.0839517822265625,
+    "val_optimality_gap_pct": 6.163884384963485,
+    "lr": 0.001
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.499310760558406,
+    "val_loss": 0.5100536607205868,
+    "val_avg_tour_length": 4.074329650878906,
+    "val_optimality_gap_pct": 5.913753410260201,
+    "lr": 0.001
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.49459840640237057,
+    "val_loss": 0.5056857764720917,
+    "val_avg_tour_length": 4.055995147705078,
+    "val_optimality_gap_pct": 5.43714100663852,
+    "lr": 0.001
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.4915873623346981,
+    "val_loss": 0.5052853748202324,
+    "val_avg_tour_length": 4.056901489257813,
+    "val_optimality_gap_pct": 5.460701701021987,
+    "lr": 0.001
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.48374580544761464,
+    "val_loss": 0.5005145147442818,
+    "val_avg_tour_length": 4.073236511230469,
+    "val_optimality_gap_pct": 5.885336828125631,
+    "lr": 0.001
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.4802841634690007,
+    "val_loss": 0.49632351472973824,
+    "val_avg_tour_length": 4.045777923583985,
+    "val_optimality_gap_pct": 5.171540368294153,
+    "lr": 0.001
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.47481801275965535,
+    "val_loss": 0.49977516382932663,
+    "val_avg_tour_length": 4.035839080810547,
+    "val_optimality_gap_pct": 4.913176359269466,
+    "lr": 0.001
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.47575911728641657,
+    "val_loss": 0.4974467232823372,
+    "val_avg_tour_length": 4.0567003479003905,
+    "val_optimality_gap_pct": 5.455472954711281,
+    "lr": 0.001
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.471580467646635,
+    "val_loss": 0.4983287788927555,
+    "val_avg_tour_length": 4.041068023681641,
+    "val_optimality_gap_pct": 5.049104723761501,
+    "lr": 0.001
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.46768300216409225,
+    "val_loss": 0.487224817276001,
+    "val_avg_tour_length": 4.049984069824219,
+    "val_optimality_gap_pct": 5.280880744225577,
+    "lr": 0.001
+  },
+  {
+    "epoch": 21,
+    "train_loss": 0.4634711863119391,
+    "val_loss": 0.4905775412917137,
+    "val_avg_tour_length": 4.0429372863769535,
+    "val_optimality_gap_pct": 5.097696920548436,
+    "lr": 0.0005
+  },
+  {
+    "epoch": 22,
+    "train_loss": 0.45381276479250265,
+    "val_loss": 0.4805181622505188,
+    "val_avg_tour_length": 4.025323333740235,
+    "val_optimality_gap_pct": 4.639815502989846,
+    "lr": 0.0005
+  },
+  {
+    "epoch": 23,
+    "train_loss": 0.45187754834754557,
+    "val_loss": 0.47926217317581177,
+    "val_avg_tour_length": 4.034919128417969,
+    "val_optimality_gap_pct": 4.889261845912491,
+    "lr": 0.0005
+  },
+  {
+    "epoch": 24,
+    "train_loss": 0.4497334666644471,
+    "val_loss": 0.479001946747303,
+    "val_avg_tour_length": 4.022954864501953,
+    "val_optimality_gap_pct": 4.578246241698227,
+    "lr": 0.0005
+  },
+  {
+    "epoch": 25,
+    "train_loss": 0.448630478563188,
+    "val_loss": 0.47566304355859756,
+    "val_avg_tour_length": 4.036260437011719,
+    "val_optimality_gap_pct": 4.924129674443455,
+    "lr": 0.0005
+  },
+  {
+    "epoch": 26,
+    "train_loss": 0.44743114408058454,
+    "val_loss": 0.47596289217472076,
+    "val_avg_tour_length": 4.028884063720703,
+    "val_optimality_gap_pct": 4.732378037057379,
+    "lr": 0.0005
+  },
+  {
+    "epoch": 27,
+    "train_loss": 0.44566331219069566,
+    "val_loss": 0.48870278894901276,
+    "val_avg_tour_length": 4.029579315185547,
+    "val_optimality_gap_pct": 4.750451364086702,
+    "lr": 0.0005
+  },
+  {
+    "epoch": 28,
+    "train_loss": 0.4454785268517989,
+    "val_loss": 0.4715842120349407,
+    "val_avg_tour_length": 4.027342834472656,
+    "val_optimality_gap_pct": 4.692313194859081,
+    "lr": 0.00025
+  },
+  {
+    "epoch": 29,
+    "train_loss": 0.4398636399190637,
+    "val_loss": 0.4686419256031513,
+    "val_avg_tour_length": 4.020435211181641,
+    "val_optimality_gap_pct": 4.512746892525707,
+    "lr": 0.00025
+  },
+  {
+    "epoch": 30,
+    "train_loss": 0.4375780511505996,
+    "val_loss": 0.4738725610077381,
+    "val_avg_tour_length": 4.022922576904297,
+    "val_optimality_gap_pct": 4.577406913281194,
+    "lr": 0.00025
+  }
+]
