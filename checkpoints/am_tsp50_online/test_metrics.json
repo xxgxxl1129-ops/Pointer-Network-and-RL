@@ -1,0 +1,23 @@
+{
+  "decoding": {
+    "greedy": {
+      "avg_tour_length": 6.12177001953125,
+      "optimality_gap_pct": 5.724895904474435,
+      "num_samples": null,
+      "beam_width": null
+    },
+    "sample": {
+      "avg_tour_length": 5.932232666015625,
+      "optimality_gap_pct": 2.451526126368422,
+      "num_samples": 128,
+      "beam_width": null
+    },
+    "beam": {
+      "avg_tour_length": 6.04568603515625,
+      "optimality_gap_pct": 4.410901536443528,
+      "num_samples": null,
+      "beam_width": 5
+    }
+  },
+  "model": "attention_model"
+}
